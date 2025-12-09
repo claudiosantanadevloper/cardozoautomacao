@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise Detalhada e Seleção de Logo - Cardozo Automação</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a1a;
+            color: #e0e0e0;
+        }
+        .hero-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.3;
+        }
+        .glass-effect {
+            background: rgba(16, 16, 32, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.4s ease;
+        }
+        .glass-effect:hover {
+            transform: translateY(-5px);
+            border-color: rgba(0, 198, 255, 0.4);
+            box-shadow: 0 10px 30px -10px rgba(0, 198, 255, 0.2);
+        }
+        .glass-header {
+            background: rgba(10, 10, 26, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-warning {
+            background: rgba(32, 16, 16, 0.4);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 99, 71, 0.2);
+            transition: all 0.3s ease;
+        }
+        .glass-warning:hover {
+            border-color: rgba(255, 99, 71, 0.5);
+            transform: translateY(-5px);
+        }
+        .glass-success {
+            background: rgba(16, 32, 24, 0.4);
+            border: 1px solid rgba(0, 198, 255, 0.2);
+        }
+        .badge {
+            font-size: 0.75rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+        }
+        .btn-select {
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+            transition: all 0.3s ease;
+        }
+        .btn-select:hover {
+            box-shadow: 0 0 15px rgba(0, 198, 255, 0.5);
+            transform: scale(1.02);
+        }
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .scroll-reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="fixed top-0 left-0 right-0 z-50 py-4 glass-header">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="w-3 h-3 bg-cyan-500 rounded-full animate-pulse"></span>
+                <span class="font-bold text-white tracking-wide">PAINEL DE DECISÃO FINAL</span>
+            </div>
+            <a href="index.html" class="text-sm text-gray-400 hover:text-white transition-colors">Voltar ao Site</a>
+        </div>
+    </header>
+
+    <main class="pt-24 pb-20 relative">
+        <canvas class="hero-canvas"></canvas>
+
+        <section class="container mx-auto px-6 text-center mb-16 relative z-10">
+            <h1 class="text-3xl md:text-5xl font-black text-white mb-6 scroll-reveal">
+                Análise e Seleção da Nova <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600">Identidade Visual</span>
+            </h1>
+            <p class="text-gray-400 max-w-3xl mx-auto scroll-reveal">
+                Abaixo, apresentamos o estudo detalhado das falhas do logo antigo, seguido da análise técnica das 5 novas propostas para sua aprovação final.
+            </p>
+        </section>
+
+        <section class="py-12 bg-[#0d0d1f] relative z-10">
+            <div class="container mx-auto px-6">
+                 <div class="text-center mb-10 scroll-reveal">
+                    <span class="badge bg-red-500/20 text-red-400 border border-red-500/30 mb-2">CONTEXTO E ERROS DE DESIGN</span>
+                    <h2 class="text-3xl font-bold text-white mb-4">Por que o logo antigo não funcionava?</h2>
+                </div>
+
+                <div class="max-w-6xl mx-auto grid lg:grid-cols-3 gap-8 mb-12">
+                    <div class="lg:col-span-1 flex justify-center items-center p-6 bg-black/50 rounded-2xl border border-gray-800 scroll-reveal">
+                        <img src="LOGO ANTIGA.png" alt="Logo Antigo Cardozo Automação" class="w-52 md:w-64 opacity-80">
+                    </div>
+                    
+                    <div class="lg:col-span-2 grid md:grid-cols-2 gap-6">
+                        
+                        <div class="glass-warning p-6 rounded-xl scroll-reveal">
+                            <h3 class="text-xl font-bold text-white mb-2">⚠️ 1. Crise de Identidade Visual</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed">
+                                Mistura de estilos: Casa vetorial ("flat") de néon com mão ilustração artística (textura e degradê). Parece uma colagem que o cérebro do cliente traduz como **"amadorismo"**.
+                            </p>
+                        </div>
+
+                        <div class="glass-warning p-6 rounded-xl scroll-reveal" style="transition-delay: 100ms;">
+                            <h3 class="text-xl font-bold text-white mb-2">🧸 2. Tipografia "Infantil"</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed">
+                                A fonte arredondada e "fofa" transmite diversão e maciez, o oposto de engenharia e alta tensão. A fonte errada estava **"barateando" o seu diploma**.
+                            </p>
+                        </div>
+
+                        <div class="glass-warning p-6 rounded-xl scroll-reveal" style="transition-delay: 200ms;">
+                            <h3 class="text-xl font-bold text-white mb-2">✂️ 3. O Corte "Seco" da Mão</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed">
+                                O punho termina em um corte reto e abrupto. Em fundo preto, a mão parecia **"flutuando"** ou que foi recortada de uma foto quadrada sem acabamento técnico.
+                            </p>
+                        </div>
+
+                        <div class="glass-warning p-6 rounded-xl scroll-reveal" style="transition-delay: 300ms;">
+                            <h3 class="text-xl font-bold text-white mb-2">🔍 4. Problema de "Escalabilidade"</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed">
+                                A textura granulada (areia) na mão era um pesadelo. No Teste do Cartão de Visita ou no perfil do Instagram, **vira uma mancha** de sujeira ou borrão.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+                    <div class="glass-warning p-6 rounded-xl md:col-span-1 scroll-reveal" style="transition-delay: 400ms;">
+                        <h3 class="text-xl font-bold text-white mb-2">🎯 5. Foco Errado de Público</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            O logo gritava "Instalador de Alexa para quartos gamer" 🎮. Afastava gerentes de fábrica que precisam de credibilidade institucional.
+                        </p>
+                    </div>
+
+                     <div class="glass-success p-6 rounded-xl md:col-span-2 scroll-reveal" style="transition-delay: 500ms;">
+                        <h3 class="text-xl font-bold text-white mb-2">👩‍⚖️ O Veredito: O que o NOVO logo corrige</h3>
+                        <ul class="text-sm space-y-1 text-gray-200">
+                            <li><span class="text-cyan-400 font-bold mr-2">✓</span> **Unidade:** Casa e mão são feitos do mesmo "material" (linhas de circuito).</li>
+                            <li><span class="text-cyan-400 font-bold mr-2">✓</span> **Fonte:** Letras retas e fortes transmitem Engenharia e Tecnologia séria.</li>
+                            <li><span class="text-cyan-400 font-bold mr-2">✓</span> **Clareza:** Funciona em qualquer tamanho, sem texturas para atrapalhar a impressão.</li>
+                            <li><span class="text-cyan-400 font-bold mr-2">✓</span> **Autoridade:** Agora você parece uma empresa de engenharia, não apenas um entusiasta.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="container mx-auto px-6 pt-20 relative z-10">
+            <div class="flex items-center gap-4 mb-8">
+                <h2 class="text-3xl font-bold text-white">Painel de Escolha: 5 Novas Propostas</h2>
+                <div class="h-px flex-1 bg-gradient-to-r from-gray-800 to-transparent"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <article class="glass-effect rounded-2xl overflow-hidden flex flex-col scroll-reveal">
+                    <div class="p-8 bg-black/20 flex justify-center items-center h-64 border-b border-white/5">
+                        <img src="LOGO.png" alt="Opção 1" class="max-h-full max-w-full object-contain">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-bold text-white">Opção 01</h3>
+                            <span class="badge bg-purple-500/20 text-purple-400">Cyberpunk</span>
+                        </div>
+                        <p class="text-gray-300 text-sm mb-4 min-h-[60px]">
+                            Uma abordagem densa e futurista. A casa é formada inteiramente por circuitos complexos, com uma "mão digital" integrada ao núcleo.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> Impacto visual tecnológico muito forte.</p>
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> Fundo escuro destaca o aspecto "neon".</p>
+                            <p class="text-xs text-orange-400 flex gap-2"><span class="font-bold">!</span> Pode ser difícil de bordar em uniformes (muitos detalhes).</p>
+                        </div>
+                        <a href="https://wa.me/5511999999999?text=Gostei+da+Opção+01" target="_blank" class="mt-auto w-full py-3 rounded-lg font-bold text-center text-white btn-select">Escolher Opção 01</a>
+                    </div>
+                </article>
+
+                <article class="glass-effect rounded-2xl overflow-hidden flex flex-col scroll-reveal" style="transition-delay: 100ms;">
+                    <div class="p-8 bg-white/5 flex justify-center items-center h-64 border-b border-white/5">
+                        <img src="LOGO 2.png" alt="Opção 2" class="max-h-full max-w-full object-contain">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-bold text-white">Opção 02</h3>
+                            <span class="badge bg-blue-500/20 text-blue-400">IoT Detalhado</span>
+                        </div>
+                        <p class="text-gray-300 text-sm mb-4 min-h-[60px]">
+                            Foco total em "Casa Inteligente". Inclui ícones de lâmpadas, termômetros e som, com ondas de Wi-Fi saindo do telhado.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> Explica visualmente todos os serviços oferecidos.</p>
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> As ondas de Wi-Fi dão movimento à marca.</p>
+                            <p class="text-xs text-orange-400 flex gap-2"><span class="font-bold">!</span> Visual um pouco carregado de informações.</p>
+                        </div>
+                        <a href="https://wa.me/5511999999999?text=Gostei+da+Opção+02" target="_blank" class="mt-auto w-full py-3 rounded-lg font-bold text-center text-white btn-select">Escolher Opção 02</a>
+                    </div>
+                </article>
+
+                <article class="glass-effect rounded-2xl overflow-hidden flex flex-col scroll-reveal" style="transition-delay: 200ms;">
+                    <div class="p-8 bg-white flex justify-center items-center h-64 border-b border-white/5">
+                        <img src="LOGO 3.png" alt="Opção 3" class="max-h-full max-w-full object-contain">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-bold text-white">Opção 03</h3>
+                            <span class="badge bg-gray-700/50 text-gray-300 border border-gray-600">Minimalista</span>
+                        </div>
+                        <p class="text-gray-300 text-sm mb-4 min-h-[60px]">
+                            A opção mais elegante e sóbria. Traços de espessura única (monoline) em azul marinho escuro.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> A melhor escalabilidade (perfeito para impressão pequena).</p>
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> Transmite engenharia de alto padrão e seriedade.</p>
+                            <p class="text-xs text-orange-400 flex gap-2"><span class="font-bold">!</span> Menos "vibrante" que as opções em neon.</p>
+                        </div>
+                        <a href="https://wa.me/5511999999999?text=Gostei+da+Opção+03" target="_blank" class="mt-auto w-full py-3 rounded-lg font-bold text-center text-white btn-select">Escolher Opção 03</a>
+                    </div>
+                </article>
+
+                <article class="glass-effect rounded-2xl overflow-hidden flex flex-col scroll-reveal" style="transition-delay: 300ms;">
+                    <div class="p-8 bg-white/5 flex justify-center items-center h-64 border-b border-white/5">
+                        <img src="LOGO 4.jpg" alt="Opção 4" class="max-h-full max-w-full object-contain">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-bold text-white">Opção 04</h3>
+                            <span class="badge bg-cyan-500/20 text-cyan-400">Tech Balanceado</span>
+                        </div>
+                        <p class="text-gray-300 text-sm mb-4 min-h-[60px]">
+                            Um excelente equilíbrio. A mão é formada por linhas de circuito que se conectam à casa, criando um fluxo contínuo.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> O ponto central brilhante cria um foco visual interessante.</p>
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> As cores gradientes são modernas e atraentes.</p>
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> Boa leitura do nome da marca.</p>
+                        </div>
+                        <a href="https://wa.me/5511999999999?text=Gostei+da+Opção+04" target="_blank" class="mt-auto w-full py-3 rounded-lg font-bold text-center text-white btn-select">Escolher Opção 04</a>
+                    </div>
+                </article>
+
+                <article class="glass-effect rounded-2xl overflow-hidden flex flex-col border-cyan-500/50 shadow-[0_0_20px_rgba(0,198,255,0.15)] scroll-reveal" style="transition-delay: 400ms;">
+                    <div class="absolute top-0 right-0 bg-cyan-500 text-black text-xs font-bold px-3 py-1 rounded-bl-lg z-20">RECOMENDADO</div>
+                    <div class="p-8 bg-white flex justify-center items-center h-64 border-b border-white/5">
+                        <img src="LOGO 5.jpg" alt="Opção 5" class="max-h-full max-w-full object-contain">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-bold text-white">Opção 05</h3>
+                            <span class="badge bg-cyan-500/20 text-cyan-400">Sólido & Moderno</span>
+                        </div>
+                        <p class="text-gray-300 text-sm mb-4 min-h-[60px]">
+                            A união perfeita entre robustez e conectividade. A mão sólida passa confiança, sustentando uma árvore de conexões.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> Melhor legibilidade à distância (Outdoor/Fachada).</p>
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> Separação clara entre elemento humano (mão) e tecnologia.</p>
+                            <p class="text-xs text-green-400 flex gap-2"><span class="font-bold">+</span> Versatilidade: Funciona bem em fundo claro e escuro.</p>
+                        </div>
+                        <a href="https://wa.me/5511999999999?text=Decidi+pela+Opção+05" target="_blank" class="mt-auto w-full py-3 rounded-lg font-bold text-center text-white btn-select ring-2 ring-cyan-400 ring-offset-2 ring-offset-[#0a0a1a]">Escolher Opção 05</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#101020] border-t border-gray-800 py-8 text-center text-gray-500 text-sm">
+        <p>Painel de Decisão Final. Escolha a opção desejada para notificar a equipe via WhatsApp.</p>
+    </footer>
+
+    <script>
+        // Lógica de Partículas e Scroll Reveal para o mesmo estilo visual
+        const canvas = document.querySelector('.hero-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2;
+                this.speedX = Math.random() * 0.5 - 0.25;
+                this.speedY = Math.random() * 0.5 - 0.25;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                if (this.x < 0) this.x = canvas.width;
+                if (this.x > canvas.width) this.x = 0;
+                if (this.y < 0) this.y = canvas.height;
+                if (this.y > canvas.height) this.y = 0;
+            }
+            draw() {
+                ctx.fillStyle = 'rgba(0, 198, 255, 0.3)';
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function initParticles() {
+            particles = [];
+            const count = window.innerWidth > 768 ? 50 : 20;
+            for (let i = 0; i < count; i++) particles.push(new Particle());
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', () => { resizeCanvas(); initParticles(); });
+        resizeCanvas();
+        initParticles();
+        animate();
+
+        // Scroll Reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1 });
+        
+        document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
